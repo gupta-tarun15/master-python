@@ -97,11 +97,13 @@ if height >= 120:
         else:
             print("You have to pay $7 for the ride.");
     elif age > 18:
-        click_photos = input("Do you want to click photos? (yes/no) : ");
-        if click_photos.lower() == "yes":
-            print("You have to pay $12 for the ride and $3 for the photos.");
-        else:
-            print("You have to pay $12 for the ride.");
+        if age >= 45 and age <=55:
+            print("You can ride for free.");
+        else:          
+            click_photos = input("Do you want to click photos? (yes/no) : ");
+            if click_photos.lower() == "yes":
+                print("You have to pay $12 for the ride and $3 for the photos.");
+        
 else:
     print("Sorry you have to grow taller before you can ride.");
 
